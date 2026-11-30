@@ -1,0 +1,6 @@
+{
+  "appId": "com.akhilfit.app",
+  "appName": "AKHIL FIT",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
