@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101b18"><title>AKHIL FIT</title>
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div><span class="eyebrow">YOUR DAILY COMPANION</span><h1>AKHIL <b>FIT</b></h1></div><div class="avatar">AF</div></header>
+<main>
+<section class="welcome"><p id="today"></p><h2>Small steps.<br><em>Stronger you.</em></h2><p>Build healthy habits, one day at a time.</p></section>
+<nav class="tabs"><button class="tab active" data-tab="home">Home</button><button class="tab" data-tab="food">Food</button><button class="tab" data-tab="workout">Workout</button><button class="tab" data-tab="progress">Progress</button></nav>
+<section id="home" class="panel active">
+<div class="grid two"><article class="card dark"><span class="label">TODAY'S CALORIES</span><strong id="calTotal">0</strong><small>kcal logged</small><div class="bar"><i id="calBar"></i></div><small>Guide: around 2,000 kcal*</small></article><article class="card"><span class="label">WATER</span><strong id="waterTotal">0</strong><small>of 8 glasses</small><button class="smallbtn" id="addWater">+ Add glass</button></article></div>
+<article class="card"><div class="row"><div><span class="label">PROTEIN TRACKER</span><h3><span id="proteinTotal">0</span> g <small>/ 70 g*</small></h3></div><span class="pill">Daily</span></div><div class="bar"><i id="proteinBar"></i></div></article>
+<article class="card"><div class="row"><div><span class="label">QUICK ACTION</span><h3>Log your meal</h3><p>Track food and build consistency.</p></div><button class="round" data-go="food">＋</button></div></article>
+<article class="notice"><b>Health first</b><p>Your current BMI estimate is about 16.0, which is below the usual adult range. Please arrange a check-up with a healthcare professional before starting intense exercise or using weight-gain supplements. Calorie and protein figures here are rough starting guides, not medical prescriptions.</p></article>
+</section>
+<section id="food" class="panel"><h2>Food diary</h2><p class="muted">Add meals and keep an eye on your daily intake.</p><article class="card form"><label>Food / meal<input id="foodName" placeholder="e.g. Banana, rice and dal"></label><div class="grid two"><label>Calories (kcal)<input id="foodCal" type="number" min="0" placeholder="250"></label><label>Protein (g)<input id="foodProtein" type="number" min="0" step=".1" placeholder="8"></label></div><button class="primary" id="addFood">Add food</button></article><div id="foodList"></div></section>
+<section id="workout" class="panel"><h2>Beginner movement</h2><p class="muted">Keep it gentle. Stop if you feel dizzy, faint, or unwell.</p><article class="card"><span class="label">STARTER ROUTINE · 8–10 MIN</span><div class="exercise"><span>01</span><div><b>Easy marching</b><small>1 minute · comfortable pace</small></div></div><div class="exercise"><span>02</span><div><b>Wall push-ups</b><small>5–8 reps · only if comfortable</small></div></div><div class="exercise"><span>03</span><div><b>Chair sit-to-stand</b><small>5 reps · use support</small></div></div><div class="exercise"><span>04</span><div><b>Gentle stretching</b><small>2 minutes · no pain</small></div></div><p class="muted">Start with 2–3 easy days per week, after getting medical guidance. Rest between movements.</p></article></section>
+<section id="progress" class="panel"><h2>Weight progress</h2><article class="card form"><label>Today's weight (kg)<input id="weightInput" type="number" min="1" max="300" step=".1" placeholder="42"></label><button class="primary" id="saveWeight">Save weight</button></article><article class="card"><h3>History</h3><div id="weightList" class="history"></div></article></section>
+</main><footer>Made for steady progress · <span id="year"></span></footer>
+<script src="app.js"></script>
+</body></html>
