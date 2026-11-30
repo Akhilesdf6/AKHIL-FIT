@@ -1,0 +1,18 @@
+{
+  "name": "akhil-fit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Akhil Fit - offline-first personal fitness companion",
+  "scripts": {
+    "build": "echo Web app ready",
+    "android:init": "cap add android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
